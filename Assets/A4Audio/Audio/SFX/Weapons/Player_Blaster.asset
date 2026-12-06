@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8722a3c4c27e764e95dac1d09d3554b, type: 3}
+  m_Name: Player_Blaster
+  m_EditorClassIdentifier: NewAssembly::A4Audio.SoundDef
+  clips:
+  - {fileID: 8300000, guid: 6e8fc2fbd2facd348bb1cdae7884cff5, type: 3}
+  - {fileID: 8300000, guid: 6e8fc2fbd2facd348bb1cdae7884cff5, type: 3}
+  avoidRepeat: 1
+  channel: 0
+  volume: 1
+  volumeVariance: 0.05
+  pitchMin: 0.95
+  pitchMax: 1.05
+  spatialBlend: 0.301
+  rolloff: 0
+  minDistance: 1
+  maxDistance: 20
+  loop: 0
+  maxSimultaneous: 6
+  priority: 128

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8722a3c4c27e764e95dac1d09d3554b, type: 3}
+  m_Name: Boss_Voice
+  m_EditorClassIdentifier: NewAssembly::A4Audio.SoundDef
+  clips:
+  - {fileID: 8300000, guid: 65460683ff44c5b489103a59970f0b84, type: 3}
+  - {fileID: 8300000, guid: 65460683ff44c5b489103a59970f0b84, type: 3}
+  - {fileID: 8300000, guid: 65460683ff44c5b489103a59970f0b84, type: 3}
+  avoidRepeat: 1
+  channel: 2
+  volume: 1
+  volumeVariance: 0
+  pitchMin: 1.01
+  pitchMax: 1.01
+  spatialBlend: 0.507
+  rolloff: 0
+  minDistance: 10
+  maxDistance: 60
+  loop: 0
+  maxSimultaneous: 1
+  priority: 128
